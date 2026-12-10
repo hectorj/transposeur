@@ -22,13 +22,18 @@ line and the latency figure are measured. Re-render them whenever the popup chan
 
 ## Where things stand
 
-- **Firefox — submitted as a public listing**, 2026-11-10, awaiting review:
-  <https://addons.mozilla.org/en-US/firefox/addon/transposeur/>. The French store listing is still
-  to be added from the dashboard; that needs no new version and no new review.
-- **Chrome — submitted**, 2026-11-10, awaiting review. Item id `ggdcpankgikheehfahcpgkoinkfkglhi`,
-  so the install link will be
-  <https://chrome.google.com/webstore/detail/ggdcpankgikheehfahcpgkoinkfkglhi>. Unlisted: that link
-  is the only way to reach it. See "Chrome Web Store, step by step" below for what was filled in.
+As checked on 2026-12-10:
+
+- **Firefox — approved and public**, version 0.1.0, live since 2026-11-12 (submitted 2026-11-10):
+  <https://addons.mozilla.org/en-US/firefox/addon/transposeur/>. The French store listing is in
+  place.
+- **Chrome — approved, unlisted**, version 0.1.0 (submitted 2026-11-10). Item id
+  `ggdcpankgikheehfahcpgkoinkfkglhi`, install link
+  <https://chromewebstore.google.com/detail/transposeur/ggdcpankgikheehfahcpgkoinkfkglhi>. Unlisted:
+  that link is the only way to reach it. Going public is a visibility change in the dashboard and
+  may trigger a new review. The French summary shows (it comes from the manifest); whether the
+  French *detailed* description was added in the dashboard is not checked. See "Chrome Web Store,
+  step by step" below for what was filled in.
 
 Loading unpacked works for development but Chrome nags about developer mode on every start, and
 Firefox drops temporary add-ons on restart. Neither is good for a non-technical user.
